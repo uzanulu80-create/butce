@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="yesil">#0f5c4a</color>
+  <style name="Tema" parent="android:Theme.Material.Light.NoActionBar">
+    <item name="android:colorAccent">@color/yesil</item>
+    <item name="android:windowBackground">@color/yesil</item>
+    <item name="android:statusBarColor">@color/yesil</item>
+
+  </style>
+</resources>
